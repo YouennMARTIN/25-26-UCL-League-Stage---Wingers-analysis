@@ -9,3 +9,12 @@ In order to get data from FotMob, I scraped the data by using the scraping tool 
 - Scrapes match info from FotMob
 - Extracts data for specific leagues, seasons, and matchweeks
 - Merges players' or teams' data from match info for further analysis.
+
+## Wingers' analyses 
+- Playting time
+- Running and sprinting actions
+- 1v1 situations
+- Passes efficiency
+- Actions near opponents' box
+- Opportunities creation
+- Charts for players comparison (radar and pizza charts)
